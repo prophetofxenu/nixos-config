@@ -16,7 +16,6 @@
     ../../programs/utilities.nix
 
     ./wireguard.nix
-    ../../networking/wireguard-local-proxy.nix
   ];
 
   # Enable flakes
