@@ -106,7 +106,7 @@ rec {
     packages = with pkgs; [
       # utilities
       keepassxc
-      #logseq
+      logseq_2
 
       # im
       discord

@@ -171,7 +171,7 @@
     packages = with pkgs; [
       # utilities
       liquidctl
-      logseq
+      logseq_2
 
       # internet
       chromium

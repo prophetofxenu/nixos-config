@@ -200,7 +200,7 @@
     useDefaultShell = false;
     packages = with pkgs; [
       # utilities
-      logseq
+      logseq_2
       keepassxc
       megasync
 
