@@ -108,6 +108,11 @@ vim.lsp.config('nixd', {
 })
 vim.lsp.enable('nixd')
 
+vim.lsp.config('rust_analyzer', {
+  capabilities = blink_caps
+})
+vim.lsp.enable('rust_analyzer')
+
 vim.lsp.config('zls', {
   capabilities = blink_caps,
   cmd = { 'zls' },
