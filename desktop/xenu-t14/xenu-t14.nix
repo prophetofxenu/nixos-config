@@ -44,6 +44,11 @@
     };
   };
 
+  # needed for displaylink
+  services.xserver.videoDrivers = [ "displaylink" ];
+  systemd.services.dlm.wantedBy = [ "multi-user.target" ];
+  environment.variables.KWIN_DRM_PREFER_COLOR_DEPTH = "24";
+
   swapDevices = [{
     device = "/var/lib/swapfile";
     size = 16 * 1024;
@@ -71,6 +76,7 @@
 
   environment.systemPackages = with pkgs; [
     curl
+    displaylink
     unzip
     wget
     zip
