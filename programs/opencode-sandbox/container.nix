@@ -55,7 +55,7 @@ in
             };
 
             packages = lib.options.mkOption {
-              type = lib.types.listOf lib.types.str;
+              type = lib.types.listOf lib.types.package;
               default = [];
               description = "Extra packages to include in the container's systemPackages.";
             };
