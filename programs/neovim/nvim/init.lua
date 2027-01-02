@@ -108,6 +108,11 @@ vim.lsp.config('nixd', {
 })
 vim.lsp.enable('nixd')
 
+vim.lsp.config('pyright', {
+  capabilities = blink_caps
+})
+vim.lsp.enable('pyright')
+
 vim.lsp.config('rust_analyzer', {
   capabilities = blink_caps
 })

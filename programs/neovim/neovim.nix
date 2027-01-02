@@ -48,6 +48,7 @@ in
     # LSP
     clang-tools
     nixd
+    pyright
     zls
   ];
 
